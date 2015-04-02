@@ -1,0 +1,2 @@
+Dans le dossier main_ino vous trouverez les deux fichiers permettant d'activer les capteurs ainsi que les LED RGB par rapport a différents taux (lumière, pollution, humidité...).
+Ces LEDS s'allumeront en fonction des règles définis dans le code.
